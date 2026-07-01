@@ -1,0 +1,52 @@
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head>
+  <meta charset="UTF-8"> 
+  <title>Mon Tableau de Bord</title> 
+  <link rel="stylesheet" href="style1.css"> 
+</head>
+<body> 
+
+  <header> 
+    <h1>Tableau de Bord Personnel</h1> 
+    <button id="toggle-theme">🌙/☀️</button> 
+  </header>
+
+  <!-- Module A : Carte de profil -->
+  <section id="profil"> 
+    <h2>Mon Profil</h2> 
+    <div id="profil-card"></div> 
+    <input type="text" id="new-name" placeholder="Nouveau prénom"> 
+    <button id="update-name">Modifier mon profil</button>
+  </section>
+
+  <!-- Module B : Liste de tâches -->
+  <section id="taches"> 
+    <h2>Mes Tâches</h2> 
+    <input type="text" id="task-input" placeholder="Nouvelle tâche"> 
+    <button id="add-task">Ajouter</button> 
+    <ul id="task-list"></ul> 
+    <p>Tâches restantes : <span id="remaining-count">0</span></p> 
+  </section>
+
+  <!-- Module C : Quiz -->
+  <section id="quiz"> 
+    <h2>Mini Quiz</h2> 
+    <div id="quiz-container"></div> 
+    <button id="restart-quiz" style="display:none;">Recommencer</button> 
+  </section>
+
+  <!-- Module D : Outil utilitaire (exemple : Chronomètre) -->
+  <section id="chrono"> 
+    <h2>Chronomètre</h2> 
+    <div id="timer">00:00</div> 
+    <button id="start">Démarrer</button> 
+    <button id="pause">Pause</button> 
+    <button id="reset">Réinitialiser</button> 
+    <ul id="history"></ul> 
+    <button id="mark">Marquer</button> 
+  </section>
+
+  <script src="script1.js"></script>
+</body>
+</html> 

@@ -1,0 +1,167 @@
+/* Palette moderne */
+:root {
+  --primary: #4a90e2;
+  --secondary: #50e3c2;
+  --danger: #e94e77;
+  --bg-light: #f9f9f9;
+  --bg-dark: #1e1e2f;
+  --text-light: #ffffff;
+  --text-dark: #333333;
+}
+
+/* Mode clair par défaut */
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  transition: background-color 0.4s, color 0.4s;
+}
+
+/* Mode sombre */
+body.dark {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--primary);
+  color: white;
+  padding: 15px 25px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+#toggle-theme {
+  background: var(--secondary);
+  border: none;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+#toggle-theme:hover {
+  transform: rotate(180deg);
+}
+
+/* Sections */
+section {
+  margin: 25px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+body.dark section {
+  background: #2a2a3d;
+}
+section:hover {
+  transform: translateY(-5px);
+}
+
+/* Titres */
+section h2 {
+  margin-top: 0;
+  color: var(--primary);
+  font-size: 1.4rem;
+  border-bottom: 2px solid var(--secondary);
+  padding-bottom: 5px;
+}
+
+/* Boutons */
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+button:hover {
+  background: var(--secondary);
+  transform: scale(1.05);
+}
+button:active {
+  transform: scale(0.95);
+}
+
+/* Inputs */
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin: 5px 0;
+  width: 60%;
+}
+
+/* Liste de tâches */
+#task-list {
+  list-style: none;
+  padding: 0;
+}
+#task-list li {
+  background: #f0f0f0;
+  margin: 6px 0;
+  padding: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s;
+}
+#task-list li.completed {
+  text-decoration: line-through;
+  background: #d3d3d3;
+  color: gray;
+}
+
+/* Quiz */
+#quiz-container button {
+  display: block;
+  margin: 8px 0;
+  width: 100%;
+  background: var(--secondary);
+  color: black;
+  font-weight: bold;
+}
+
+/* Chronomètre */
+#timer {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 10px 0;
+  color: var(--primary);
+}
+#history {
+  list-style: none;
+  padding: 0;
+}
+#history li {
+  background: #eee;
+  margin: 4px 0;
+  padding: 6px;
+  border-radius: 4px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  section {
+    margin: 15px;
+    padding: 15px;
+  }
+  header h1 {
+    font-size: 1.2rem;
+  }
+}
